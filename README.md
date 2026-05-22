@@ -63,7 +63,7 @@ Los datos provienen del **Behavioral Risk Factor Surveillance System (BRFSS) 201
 
 - [Ver dataset en Kaggle](https://www.kaggle.com/datasets/alexteboul/heart-disease-health-indicators-dataset/data)
 - [Ver fuente original CDC](https://www.cdc.gov/brfss/annual_data/annual_2015.html)
-- [Ver Dashboard en tu navegador](https://77nb09-camilo0andr0s-mujica0escorcia.shinyapps.io/heart-disease-dashboard/)
+- [Ver Dashboard en tu navegador](https://77nb09-camilo0andr0s-mujica0escorcia.shinyapps.io/EDA_HDA/)
 - [Ver Bookdown en tu navegador](https://camilo0709.github.io/Shiny_Modelo/)
 - [Ver video explicativo del Dashboard](https://youtu.be/43CdwjrhgLE)
 ## Equipo
